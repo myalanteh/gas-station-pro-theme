@@ -1,0 +1,28 @@
+/*
+Theme Name: Gas Station Pro
+Theme URI: https://github.com/yourusername/gas-station-pro-theme
+Author: Alan Teh
+Author URI: https://github.com/yourusername
+Description: A professional WordPress theme for gas stations, fuel delivery businesses, LPG cylinder shops, convenience stores, and local service stations. Built with responsive layouts, WooCommerce-ready styling, service sections, delivery CTA, and clean portfolio-ready code.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: gas-station-pro
+Tags: custom-logo, custom-menu, featured-images, e-commerce, blog, one-column, two-columns, responsive-layout
+*/
+
+:root{
+  --gsp-primary:#0f3d2e;
+  --gsp-secondary:#f4b400;
+  --gsp-dark:#111827;
+  --gsp-muted:#6b7280;
+  --gsp-light:#f8fafc;
+  --gsp-white:#ffffff;
+  --gsp-border:#e5e7eb;
+  --gsp-radius:18px;
+  --gsp-shadow:0 18px 45px rgba(15,23,42,.10);
+}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--gsp-dark);background:#fff;line-height:1.6} a{color:inherit;text-decoration:none} img{max-width:100%;height:auto}.container{width:min(1180px,92%);margin:auto}.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gsp-secondary);color:#111827;padding:14px 22px;border-radius:999px;font-weight:700;box-shadow:0 12px 30px rgba(244,180,0,.25)}.btn.dark{background:var(--gsp-primary);color:white}.topbar{background:var(--gsp-primary);color:white;font-size:14px;padding:9px 0}.topbar .container{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.site-header{background:white;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--gsp-border)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px}.brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--gsp-primary),#1b7a57);display:grid;place-items:center;color:var(--gsp-secondary)}.menu{display:flex;gap:24px;align-items:center}.menu a{font-weight:700;color:#263241}.menu a:hover{color:var(--gsp-primary)}.hero{background:linear-gradient(120deg,rgba(15,61,46,.96),rgba(20,96,69,.88)),url('assets/images/hero-placeholder.svg');background-size:cover;background-position:center;color:white;padding:90px 0}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:48px}.eyebrow{color:var(--gsp-secondary);font-weight:800;text-transform:uppercase;letter-spacing:.08em}.hero h1{font-size:clamp(38px,6vw,70px);line-height:1.02;margin:12px 0 18px}.hero p{font-size:19px;color:#e5f4ee;max-width:650px}.hero-card{background:white;color:var(--gsp-dark);border-radius:var(--gsp-radius);padding:28px;box-shadow:var(--gsp-shadow)}.hero-card h3{margin-top:0}.quick-list{display:grid;gap:12px;margin:20px 0}.quick-list div{display:flex;justify-content:space-between;border-bottom:1px solid var(--gsp-border);padding-bottom:10px}.section{padding:78px 0}.section.alt{background:var(--gsp-light)}.section-title{text-align:center;max-width:760px;margin:0 auto 42px}.section-title h2{font-size:clamp(30px,4vw,46px);margin:0 0 12px}.section-title p{color:var(--gsp-muted);font-size:18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{background:white;border:1px solid var(--gsp-border);border-radius:var(--gsp-radius);padding:28px;box-shadow:0 8px 25px rgba(17,24,39,.05)}.card-icon{width:54px;height:54px;border-radius:16px;background:#fff7d6;color:#7a5600;display:grid;place-items:center;font-size:25px;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:22px}.card p{color:var(--gsp-muted);margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.feature-box{background:white;border-radius:var(--gsp-radius);padding:28px;box-shadow:var(--gsp-shadow)}.ticks{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px}.ticks li:before{content:'✓';color:var(--gsp-primary);font-weight:900;margin-right:10px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.product{border:1px solid var(--gsp-border);border-radius:var(--gsp-radius);padding:22px;background:white}.price{font-size:24px;font-weight:900;color:var(--gsp-primary)}.cta{background:var(--gsp-primary);color:white;border-radius:28px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:20px}.site-footer{background:#0b1220;color:#d1d5db;padding:54px 0 20px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}.site-footer h4,.site-footer h3{color:white}.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:18px;color:#9ca3af}.content-area{padding:60px 0}.post-card{border-bottom:1px solid var(--gsp-border);padding:24px 0}.woocommerce ul.products li.product,.woocommerce-page ul.products li.product{border:1px solid var(--gsp-border);border-radius:var(--gsp-radius);padding:18px;box-shadow:0 8px 24px rgba(0,0,0,.04)}.woocommerce a.button,.woocommerce button.button,.woocommerce input.button{background:var(--gsp-primary)!important;color:#fff!important;border-radius:999px!important}.woocommerce span.onsale{background:var(--gsp-secondary);color:#111827}.screen-reader-text{position:absolute;left:-9999px}@media(max-width:900px){.menu{display:none}.hero-grid,.split,.footer-grid{grid-template-columns:1fr}.cards,.product-grid{grid-template-columns:1fr 1fr}.cta{display:block}}@media(max-width:560px){.cards,.product-grid{grid-template-columns:1fr}.hero{padding:60px 0}.topbar .container{display:block}.nav{height:68px}.brand{font-size:18px}}

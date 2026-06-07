@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="content-area"><div class="container"><h1>Page Not Found</h1><p>The page you are looking for does not exist.</p><a class="btn dark" href="<?php echo esc_url(home_url('/')); ?>">Back to Home</a></div></main><?php get_footer(); ?>
